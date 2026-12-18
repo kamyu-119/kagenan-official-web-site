@@ -1,0 +1,393 @@
+@charset "utf-8";
+
+*,
+::before,
+::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+html {
+  min-height: 100%;
+  background-color: #fff;
+}
+
+body {
+  font-family: "Noto Serif JP", serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+  line-height: 1.8;
+  min-height: 100vh;
+  /* background-color: #fff; */
+}
+
+img {
+  max-width: 100%;
+}
+
+main {
+  margin-top: 100px;
+}
+
+/* ここからheader */
+
+.header {
+  background-image: url(../img/header-img.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 10;
+  box-shadow: 0 3px 6px rgb(165, 165, 149);
+}
+
+.header-inner {
+  max-width: 1366px;
+  height: 100px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-logo {
+  display: block;
+  width: 150px;
+  margin-left: 100px;
+}
+
+.toggle-menu-button {
+  display: none;
+}
+
+.site-menu ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.site-menu ul li {
+  font-size: 22px;
+  padding: 5px;
+  margin: 0 15px;
+}
+
+.site-menu ul li a {
+  display: block;
+  padding: 15px 10px;
+}
+
+.site-menu ul li a {
+  display: block;
+  padding: 15px 10px 5px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* ホバー時の文字色 */
+.site-menu ul li a:hover {
+  color: #9b8055;
+}
+
+/* 下線の演出 */
+.site-menu ul li a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 5px;
+  width: 0;
+  height: 1px;
+  background-color: #9b8055;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.site-menu ul li a:hover::after {
+  width: 70%;
+}
+
+/* ここからmain */
+
+/* ここからfooter */
+
+.footer {
+  background-image: url(../img/header-img.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.footer-inner {
+  max-width: 1366px;
+  margin: 0 auto;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-logo {
+  display: block;
+  width: 45%;
+  margin-left: -150px;
+}
+
+.footer-site-menu {
+  margin: 0 100px 0 20px;
+  padding: 15px 20px;
+  border-left: 2px solid;
+  border-right: 2px solid;
+}
+
+.footer-site-menu ul li {
+  font-size: 23px;
+  margin: 5px 0 25px;
+  text-align: center;
+}
+
+.footer-site-menu ul li:last-child {
+  margin-bottom: 0;
+}
+
+.footer-site-menu ul li a {
+  display: block;
+  padding: 5px;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+/* ホバー時の文字色 */
+.footer-site-menu ul li a:hover {
+  color: #9b8055;
+}
+
+/* 下線の演出 */
+.footer-site-menu ul li a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 5px;
+  width: 0;
+  height: 1px;
+  background-color: #9b8055;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.footer-site-menu ul li a:hover::after {
+  width: 70%;
+}
+
+.footer-sns {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-sns img {
+  width: 65px;
+  margin: 15px 5px;
+}
+
+.footer-copy {
+  background-color: #000;
+  padding: 30px 0;
+  color: #fff;
+  text-align: center;
+}
+
+/* レスポンシブここから */
+
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 17px;
+  }
+
+  main {
+    margin-top: 60px;
+  }
+
+  .site-menu ul {
+    display: block;
+    text-align: center;
+  }
+
+  .site-menu li {
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  
+
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    z-index: 10;
+  }
+
+  .header-inner {
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 100%;
+    position: relative;
+  }
+
+  .header-logo {
+    width: 100%;
+    height: auto;
+    max-width: 100px;
+    margin-top: 10px;
+    margin-left: 10px;
+  }
+
+  .header-site-menu {
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    right: 0px;
+    background-image: url(../img/goaisatu-img.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 30px;
+    padding-bottom: 50px;
+  
+    transform: translateX(100%);
+    transition: transform 0.4s ease, visibility 0.4s ease;
+    visibility: hidden;
+  }
+
+  .site-menu ul li a,
+  .footer-site-menu ul li a {
+    transition: none;
+  }
+
+  .site-menu ul li a::after {
+    display: none;
+  }
+
+  .site-menu ul li a:hover,
+  .footer-site-menu ul li a:hover {
+    color: #9b8055;
+  }
+
+  .toggle-menu-button {
+    display: block;
+    position: relative; /* ★ ① ボタンを基準位置にする（超重要！） */
+    width: 44px;
+    height: 34px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    cursor: pointer; /* マウスカーソルを指マークにする */
+  }
+
+  .toggle-menu-button span,
+  .toggle-menu-button::before,
+  .toggle-menu-button::after {
+    content: "";
+    position: absolute;
+    left: 7px; /* ★ ② 左右の余白を均等にしてボタンの中央に配置 */
+    width: 30px;
+    height: 2px;
+    background-color: #000;
+    transition: transform 0.3s ease, top 0.3s ease, opacity 0.3s ease;
+  }
+
+  .toggle-menu-button::before {
+    top: 10px;
+  }
+
+  .toggle-menu-button span {
+    top: 16px;
+  }
+
+  .toggle-menu-button::after {
+    top: 22px;
+  }
+
+  /* ==========================================
+       ▼ `.is-show` がついたとき（「×」に変形する＆メニューが開く）
+       ========================================== */
+
+  .toggle-menu-button.is-show::before {
+    top: 16px;
+    transform: rotate(45deg);
+  }
+
+  .toggle-menu-button.is-show span {
+    opacity: 0;
+  }
+
+  .toggle-menu-button.is-show::after {
+    top: 16px;
+    transform: rotate(-45deg);
+  }
+
+  .header-site-menu.is-show {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .footer-inner {
+    display: block;
+    padding: 30px 0;
+  }
+
+  .footer-logo {
+    display: block;
+    width: 60%;
+    max-width: 180px;
+    min-width: 0;
+    margin: 0 auto;
+  }
+
+  .footer-site-menu {
+    width: 100%;
+    max-width: 250px;
+    border: none;
+    margin: 0 auto;
+    padding: 10px 0;
+  }
+
+  .footer-site-menu ul {
+    width: 100%;
+  }
+
+  .footer-site-menu ul li {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+  }
+
+  .footer-sns {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 200px;
+    margin: 20px auto 0;
+  }
+  
+}
